@@ -1,0 +1,213 @@
+{
+  "sklearn_version": "1.10.0",
+  "train_rows": 99344,
+  "test_rows": 13916,
+  "latest_t": 29,
+  "latest_quarter": "2026 Q2",
+  "num": [
+    "area_m2",
+    "walk_min",
+    "age",
+    "coverage_pct",
+    "far_pct",
+    "t"
+  ],
+  "cat": [
+    "ward",
+    "layout",
+    "structure",
+    "zoning",
+    "renovated"
+  ],
+  "scores_2025": {
+    "baseline: mean price": {
+      "RMSE (¥M)": 62.4201,
+      "MAE (¥M)": 32.067,
+      "within ±10%": 0.0897,
+      "mean error (¥M)": 14.1613
+    },
+    "baseline: rule of thumb": {
+      "RMSE (¥M)": 42.7957,
+      "MAE (¥M)": 18.5326,
+      "within ±10%": 0.2408,
+      "mean error (¥M)": 9.8597
+    },
+    "linear regression": {
+      "RMSE (¥M)": 40.6143,
+      "MAE (¥M)": 17.6984,
+      "within ±10%": 0.2191,
+      "mean error (¥M)": 4.2092
+    },
+    "random forest": {
+      "RMSE (¥M)": 28.5491,
+      "MAE (¥M)": 12.8594,
+      "within ±10%": 0.3622,
+      "mean error (¥M)": 7.5406
+    }
+  },
+  "check_2026": {
+    "app model": {
+      "RMSE (¥M)": 28.9854,
+      "MAE (¥M)": 12.4284,
+      "within ±10%": 0.3692,
+      "mean error (¥M)": 5.1132
+    },
+    "rule of thumb (2025 comps)": {
+      "RMSE (¥M)": 46.2768,
+      "MAE (¥M)": 19.033,
+      "within ±10%": 0.2292,
+      "mean error (¥M)": 9.6645
+    }
+  },
+  "band_edges": [
+    0,
+    20,
+    40,
+    60,
+    100
+  ],
+  "band_labels": [
+    "under ¥20M",
+    "¥20-40M",
+    "¥40-60M",
+    "¥60-100M",
+    "¥100M+"
+  ],
+  "band_mae": [
+    3.62,
+    4.75,
+    10.89,
+    21.08,
+    56.19
+  ],
+  "ward_ppm_2025": {
+    "Adachi": 0.6358,
+    "Arakawa": 0.9333,
+    "Bunkyo": 1.325,
+    "Chiyoda": 1.65,
+    "Chuo": 1.65,
+    "Edogawa": 0.6962,
+    "Itabashi": 0.88,
+    "Katsushika": 0.6923,
+    "Kita": 1.04,
+    "Koto": 1.16,
+    "Meguro": 1.44,
+    "Minato": 1.9464,
+    "Nakano": 1.1429,
+    "Nerima": 0.92,
+    "Ota": 1.0308,
+    "Setagaya": 1.12,
+    "Shibuya": 1.6,
+    "Shinagawa": 1.3636,
+    "Shinjuku": 1.4,
+    "Suginami": 1.0667,
+    "Sumida": 1.12,
+    "Taito": 1.2,
+    "Toshima": 1.25
+  },
+  "options": {
+    "ward": [
+      "Adachi",
+      "Arakawa",
+      "Bunkyo",
+      "Chiyoda",
+      "Chuo",
+      "Edogawa",
+      "Itabashi",
+      "Katsushika",
+      "Kita",
+      "Koto",
+      "Meguro",
+      "Minato",
+      "Nakano",
+      "Nerima",
+      "Ota",
+      "Setagaya",
+      "Shibuya",
+      "Shinagawa",
+      "Shinjuku",
+      "Suginami",
+      "Sumida",
+      "Taito",
+      "Toshima"
+    ],
+    "layout": [
+      "1DK",
+      "1DK+S",
+      "1K",
+      "1LDK",
+      "1LDK+S",
+      "1R",
+      "2DK",
+      "2DK+S",
+      "2K",
+      "2LDK",
+      "2LDK+S",
+      "3DK",
+      "3LDK",
+      "3LDK+S",
+      "4LDK",
+      "Studio",
+      "Unknown"
+    ],
+    "structure": [
+      "Light steel",
+      "RC",
+      "RC + Steel",
+      "SRC",
+      "SRC + RC",
+      "Steel",
+      "Unknown"
+    ],
+    "zoning": [
+      "Commercial",
+      "Industrial",
+      "Low-rise residential 1",
+      "Low-rise residential 2",
+      "Mid/high-rise residential 1",
+      "Mid/high-rise residential 2",
+      "Neighborhood commercial",
+      "Quasi-industrial",
+      "Quasi-residential",
+      "Residential 1",
+      "Residential 2"
+    ],
+    "renovated": [
+      "No",
+      "Unknown",
+      "Yes"
+    ]
+  },
+  "coverage_values": [
+    40.0,
+    50.0,
+    60.0,
+    80.0
+  ],
+  "far_values": [
+    60.0,
+    80.0,
+    100.0,
+    150.0,
+    200.0,
+    300.0,
+    400.0,
+    500.0,
+    600.0,
+    700.0,
+    800.0,
+    1000.0
+  ],
+  "build_year_range": [
+    1950,
+    2026
+  ],
+  "area_range": [
+    15,
+    150
+  ],
+  "walk_range": [
+    0,
+    30
+  ]
+}
