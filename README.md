@@ -3,7 +3,7 @@
 A random forest that gives a Tokyo real estate agent a starting asking price for one pre-owned condo in the 23 wards. It is trained on real MLIT sale prices, 2019–2025.
 
 - **App:** https://mgis355-p2-pantuso.streamlit.app
-- **Video:** 
+- **Video:** https://drive.google.com/file/d/1zhEMPg3zW1MYNpLrsbvontlLRIZiHvmC/view?usp=sharing 
 - **Author:** Aiko Pantuso
 
 ## Files
